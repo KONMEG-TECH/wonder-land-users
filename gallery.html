@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gallery | Gomoa Wonderland</title><meta name="description" content="Photos of Gomoa Wonderland."><meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#178a48"/><circle cx="31" cy="16" r="5.5" fill="#fff"/><path d="M4 34c7-7 13-8 20-4s15 3 20-2a24 24 0 0 1-40 6Z" fill="#1b8fb8"/><path d="M12 30c1-9 5-14 12-16-2 5-1 9 3 12-4 2-10 4-15 4Z" fill="#fff" opacity=".92"/></svg><span>Gomoa Wonderland</span></a>
+<button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About us</a><a href="gallery.html" aria-current="page">Gallery</a>
+<a class="btn btn-green btn-sm" href="https://wa.me/233557434461" target="_blank" rel="noopener">Book now</a></nav></div></header>
+<main>
+<div class="page-hero"><div class="wrap"><p class="eyebrow">Gallery</p><h1>Life at Gomoa Wonderland</h1><p class="sub">The lake, the cabins, the games and the gardens. Select a photo to see it full size.</p></div></div>
+<section style="padding-top:3rem"><div class="wrap"><div class="chips" role="group" aria-label="Filter photos"><button class="chip" data-f="all" aria-pressed="true">All</button><button class="chip" data-f="Lake" aria-pressed="false">Lake</button><button class="chip" data-f="Cabins" aria-pressed="false">Cabins</button><button class="chip" data-f="Activities" aria-pressed="false">Activities</button><button class="chip" data-f="Grounds" aria-pressed="false">Grounds</button></div>
+<div class="gallery" id="gallery">
+<figure data-cat="Lake" data-cap="Lake" class="wide"><div class="slot" data-img="images/gallery-1.jpg" data-alt="Lake" data-label="Photo 1 · Lake · images/gallery-1.jpg"></div><figcaption>Lake</figcaption></figure>
+<figure data-cat="Cabins" data-cap="Cabins"><div class="slot" data-img="images/gallery-2.jpg" data-alt="Cabins" data-label="Photo 2 · Cabins · images/gallery-2.jpg"></div><figcaption>Cabins</figcaption></figure>
+<figure data-cat="Activities" data-cap="Activities" class="tall"><div class="slot" data-img="images/gallery-3.jpg" data-alt="Activities" data-label="Photo 3 · Activities · images/gallery-3.jpg"></div><figcaption>Activities</figcaption></figure>
+<figure data-cat="Grounds" data-cap="Grounds"><div class="slot" data-img="images/gallery-4.jpg" data-alt="Grounds" data-label="Photo 4 · Grounds · images/gallery-4.jpg"></div><figcaption>Grounds</figcaption></figure>
+<figure data-cat="Lake" data-cap="Lake"><div class="slot" data-img="images/gallery-5.jpg" data-alt="Lake" data-label="Photo 5 · Lake · images/gallery-5.jpg"></div><figcaption>Lake</figcaption></figure>
+<figure data-cat="Cabins" data-cap="Cabins" class="wide"><div class="slot" data-img="images/gallery-6.jpg" data-alt="Cabins" data-label="Photo 6 · Cabins · images/gallery-6.jpg"></div><figcaption>Cabins</figcaption></figure>
+<figure data-cat="Activities" data-cap="Activities"><div class="slot" data-img="images/gallery-7.jpg" data-alt="Activities" data-label="Photo 7 · Activities · images/gallery-7.jpg"></div><figcaption>Activities</figcaption></figure>
+<figure data-cat="Grounds" data-cap="Grounds" class="tall"><div class="slot" data-img="images/gallery-8.jpg" data-alt="Grounds" data-label="Photo 8 · Grounds · images/gallery-8.jpg"></div><figcaption>Grounds</figcaption></figure>
+<figure data-cat="Lake" data-cap="Lake"><div class="slot" data-img="images/gallery-9.jpg" data-alt="Lake" data-label="Photo 9 · Lake · images/gallery-9.jpg"></div><figcaption>Lake</figcaption></figure>
+<figure data-cat="Cabins" data-cap="Cabins"><div class="slot" data-img="images/gallery-10.jpg" data-alt="Cabins" data-label="Photo 10 · Cabins · images/gallery-10.jpg"></div><figcaption>Cabins</figcaption></figure>
+<figure data-cat="Activities" data-cap="Activities" class="wide"><div class="slot" data-img="images/gallery-11.jpg" data-alt="Activities" data-label="Photo 11 · Activities · images/gallery-11.jpg"></div><figcaption>Activities</figcaption></figure>
+<figure data-cat="Grounds" data-cap="Grounds"><div class="slot" data-img="images/gallery-12.jpg" data-alt="Grounds" data-label="Photo 12 · Grounds · images/gallery-12.jpg"></div><figcaption>Grounds</figcaption></figure>
+</div></div></section>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption><div class="lb-bar"><button id="lbPrev">← Previous</button><button id="lbNext">Next →</button><button id="lbClose">Close</button></div></figure></div>
+<section class="contact" id="contact"><div class="wrap">
+<div><p class="eyebrow">Plan your visit</p><h2>Come and spend a day, or a night, with us.</h2><p>Message us to ask about rooms, tents, day visits and current rates.</p>
+<div class="actions"><a class="btn btn-white" href="https://wa.me/233557434461" target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Gomoa+Wonderland+Eduafokwaa+Ghana" target="_blank" rel="noopener">Get directions</a></div></div>
+<dl class="cinfo"><div><dt>Address</dt><dd>Gomoa Eduafokwaa, off the Accra–Winneba Highway, Central Region, Ghana</dd></div>
+<div><dt>Phone</dt><dd>+233 557 434 461</dd></div>
+<div><dt>Email</dt><dd>gomoawonderland@gmail.com</dd></div>
+<div><dt>Getting here</dt><dd>About 30 minutes past the Kasoa Toll Booth</dd></div></dl></div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><a class="brand" href="index.html"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#178a48"/><circle cx="31" cy="16" r="5.5" fill="#fff"/><path d="M4 34c7-7 13-8 20-4s15 3 20-2a24 24 0 0 1-40 6Z" fill="#1b8fb8"/><path d="M12 30c1-9 5-14 12-16-2 5-1 9 3 12-4 2-10 4-15 4Z" fill="#fff" opacity=".92"/></svg><span>Gomoa Wonderland</span></a><span>© 2026 Gomoa Wonderland. All rights reserved.</span></div></footer>
+<script src="script.js"></script>
+</body></html>
