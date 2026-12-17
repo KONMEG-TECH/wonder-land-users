@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Book your stay at Gomoa Wonderland.">
+<title>Book Your Stay | Gomoa Wonderland</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#178a48;--dark:#106b37;--blue:#1b8fb8;--ink:#18312a;--muted:#63736d;--pale:#f2f8f4;--line:#dce9e0}
+*{box-sizing:border-box}body{margin:0;font-family:"Plus Jakarta Sans",sans-serif;color:var(--ink);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.site-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid #edf2ee}.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:800;font-size:1.08rem}.logo-mark{width:42px;height:42px;flex:none}.nav{display:flex;align-items:center;gap:28px;font-size:.92rem;font-weight:600}.nav a:not(.btn):hover,.nav a[aria-current=page]{color:var(--green)}
+.btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:999px;padding:13px 22px;font:inherit;font-weight:700;cursor:pointer;transition:.2s}.btn-green{background:var(--green);color:white}.btn-green:hover{background:var(--dark);transform:translateY(-1px)}
+.menu-btn{display:none;border:0;background:transparent;padding:8px}.menu-btn svg{width:27px;height:27px}
+.hero{position:relative;overflow:hidden;padding:78px 0 72px;color:white;background:linear-gradient(115deg,rgba(13,91,48,.96),rgba(27,143,184,.88)),#178a48}.hero:after{content:"";position:absolute;width:420px;height:420px;right:-120px;bottom:-300px;border:1px solid #ffffff40;border-radius:50%;box-shadow:0 0 0 35px #ffffff0b,0 0 0 75px #ffffff09}.hero-content{position:relative;z-index:1;max-width:760px}
+.tag{display:inline-block;padding:7px 13px;border-radius:999px;background:#ffffff24;border:1px solid #ffffff40;font-size:.78rem;font-weight:700}h1{margin:18px 0 12px;font-size:clamp(2.5rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.055em}.hero p{max-width:650px;margin:0;color:#ffffffdf;font-size:1.08rem}
+.section{padding:68px 0 82px;background:var(--pale)}.eyebrow{margin:0 0 10px;color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}h2{margin:0 0 12px;font-size:clamp(1.9rem,3vw,2.55rem);line-height:1.17;letter-spacing:-.045em}.lead{margin:0;color:var(--muted)}.section-head{max-width:760px;margin-bottom:28px}
+.amenities{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0 42px}.amenity{padding:14px 15px;border:1px solid var(--line);background:white;border-radius:13px;font-size:.84rem;font-weight:700}.amenity span{color:var(--green);margin-right:7px}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-bottom:42px}.room{background:white;border:1px solid var(--line);border-radius:17px;padding:21px}.room h3{margin:0 0 5px;font-size:1.05rem}.price{color:var(--green);font-weight:800;font-size:1.25rem;margin-bottom:12px}.price small{color:var(--muted);font-size:.75rem}.room p{color:var(--muted);font-size:.84rem;margin:5px 0}.room strong{color:var(--ink)}
+.booking-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}.form-card,.policy-card{background:white;border:1px solid var(--line);border-radius:21px;padding:clamp(22px,3.5vw,34px);box-shadow:0 16px 45px #18312a0e}.form-card h3,.policy-card h3{margin:0 0 6px;font-size:1.35rem}.small{color:var(--muted);font-size:.87rem;margin:0 0 24px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:.84rem;font-weight:700}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d7e3da;border-radius:11px;background:white;color:var(--ink);font:inherit;font-size:.91rem;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px #178a481c}input[readonly]{background:#f6faf7;color:var(--dark);font-weight:700}textarea{resize:vertical}.hint{color:var(--muted);font-size:.76rem}
+.estimate{margin-top:20px;padding:18px;background:#f0f7f2;border:1px solid #dceee1;border-radius:13px}.estimate h4{margin:0 0 10px;font-size:.95rem}.estimate-row{display:flex;justify-content:space-between;gap:15px;padding:4px 0;font-size:.85rem;color:var(--muted)}.estimate-row strong{color:var(--ink);text-align:right}.estimate-total{border-top:1px solid #d4e5d9;margin-top:8px;padding-top:10px;font-size:.95rem}.estimate-total strong{color:var(--dark);font-size:1.05rem}
+.checkline{display:flex;align-items:flex-start;gap:10px;margin-top:19px;color:var(--muted);font-size:.8rem}.checkline input{width:17px;height:17px;margin-top:3px;accent-color:var(--green);flex:none}.submit-btn{width:100%;margin-top:20px}.policy-card{position:sticky;top:100px}.policy-list{padding-left:19px;margin:17px 0 0;color:var(--muted);font-size:.86rem}.policy-list li{margin:9px 0}.policy-list strong{color:var(--ink)}.policy-note{padding:14px;margin-top:20px;border-radius:12px;background:#eef7fa;color:#28657a;font-size:.82rem}
+.site-footer{background:#102f25;color:#ffffffc2;padding:25px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.site-footer .brand{color:white;font-size:.98rem}.site-footer .logo-mark{width:35px;height:35px}.copyright{font-size:.8rem}
+@media(max-width:850px){.rooms{grid-template-columns:repeat(2,1fr)}.booking-grid{grid-template-columns:1fr}.policy-card{position:static}.amenities{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.header-inner{min-height:70px}.menu-btn{display:block}.nav{display:none;position:absolute;top:70px;left:0;right:0;padding:18px 20px 22px;background:white;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:16px}.nav.open{display:flex}.nav .btn{width:100%}.hero{padding:62px 0 58px}.section{padding:52px 0 65px}}
+@media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.rooms,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.amenities{grid-template-columns:1fr 1fr}.footer-inner{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="index.html" aria-label="Gomoa Wonderland home"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#178a48"/><circle cx="31" cy="16" r="5.5" fill="#fff"/><path d="M4 34c7-7 13-8 20-4s15 3 20-2a24 24 0 0 1-40 6Z" fill="#1b8fb8"/><path d="M12 30c1-9 5-14 12-16-2 5-1 9 3 12-4 2-10 4-15 4Z" fill="#fff" opacity=".92"/></svg><span>Gomoa Wonderland</span></a>
+<button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About us</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="booking.html" aria-current="page">Book now</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-content"><span class="tag">Your nature escape starts here</span><h1>Book your stay.</h1><p>Choose your accommodation, select your dates and send your booking enquiry directly to our team on WhatsApp.</p></div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><p class="eyebrow">Accommodation overview</p><h2>Comfort, privacy and relaxation in nature.</h2><p class="lead">All rooms include air-conditioning, a mini fridge, television, kettle, complimentary Wi-Fi, pool access and daily breakfast. Optional bonfire and guided hike activities are also available.</p></div>
+<div class="amenities"><div class="amenity"><span>✓</span> Air-conditioning</div><div class="amenity"><span>✓</span> Mini fridge</div><div class="amenity"><span>✓</span> Television and kettle</div><div class="amenity"><span>✓</span> Complimentary Wi-Fi</div><div class="amenity"><span>✓</span> Pool access</div><div class="amenity"><span>✓</span> Daily breakfast</div><div class="amenity"><span>＋</span> Optional bonfire</div><div class="amenity"><span>＋</span> Guided hikes</div></div>
+<div class="section-head"><p class="eyebrow">2026/27 season</p><h2>Find your perfect room.</h2></div>
+<div class="rooms">
+<article class="room"><h3>Standard Cabin</h3><div class="price">GH₵600 <small>/ night</small></div><p><strong>Capacity:</strong> 2 persons</p><p><strong>Bedding:</strong> 1 Double Bed</p><p>Ideal for couples and solo travellers seeking a comfortable nature stay.</p></article>
+<article class="room"><h3>Queen Cabin</h3><div class="price">GH₵750 <small>/ night</small></div><p><strong>Capacity:</strong> 2 persons</p><p><strong>Bedding:</strong> 1 Queen Bed</p><p>Ideal for couples seeking upgraded comfort and space.</p></article>
+<article class="room"><h3>Brick Chalet</h3><div class="price">GH₵850 <small>/ night</small></div><p><strong>Capacity:</strong> 2 persons, plus children at an additional fee</p><p><strong>Bedding:</strong> 1 Queen Bed and 1 Couch</p><p>Ideal for small families and guests requiring additional seating space.</p></article>
+<article class="room"><h3>Lakeview Lodge</h3><div class="price">GH₵1,200 <small>/ night</small></div><p><strong>Capacity:</strong> 2 persons</p><p><strong>Bedding:</strong> 1 Queen Bed with Lake View</p><p>Ideal for guests seeking a premium scenic experience overlooking the lake.</p></article>
+<article class="room"><h3>Yaa Asantewa Suite</h3><div class="price">GH₵2,000 <small>/ night</small></div><p><strong>Capacity:</strong> 4 persons</p><p><strong>Bedding:</strong> Two Double Rooms with Kitchenette</p><p>Ideal for families and groups requiring spacious accommodation and self-catering facilities.</p></article>
+</div>
+<div class="booking-grid">
+<div class="form-card"><h3>Make a booking enquiry</h3><p class="small">Fill in your details. Your booking request will be prepared in WhatsApp for you to send.</p>
+<form id="bookingForm"><div class="form-grid">
+<div class="field full"><label for="fullName">Full name *</label><input id="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required></div>
+<div class="field"><label for="phone">Phone number *</label><input id="phone" type="tel" autocomplete="tel" placeholder="+233 ..." required></div>
+<div class="field"><label for="email">Email address *</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+<div class="field"><label for="checkIn">Check-in date *</label><input id="checkIn" type="date" required><span class="hint">Check-in time: 1:00 PM</span></div>
+<div class="field"><label for="checkOut">Check-out date *</label><input id="checkOut" type="date" required><span class="hint">Check-out time: 12:00 PM</span></div>
+<div class="field"><label for="days">Number of nights</label><input id="days" type="text" value="Select your dates" readonly aria-live="polite"></div>
+<div class="field"><label for="roomType">Accommodation *</label><select id="roomType" required><option value="">Choose a room</option><option value="Standard Cabin" data-rate="600">Standard Cabin — GH₵600/night</option><option value="Queen Cabin" data-rate="750">Queen Cabin — GH₵750/night</option><option value="Brick Chalet" data-rate="850">Brick Chalet — GH₵850/night</option><option value="Lakeview Lodge" data-rate="1200">Lakeview Lodge — GH₵1,200/night</option><option value="Yaa Asantewa Suite" data-rate="2000">Yaa Asantewa Suite — GH₵2,000/night</option></select></div>
+<div class="field"><label for="guests">Number of guests *</label><input id="guests" type="number" min="1" max="20" step="1" placeholder="e.g. 2" required></div>
+<div class="field full"><label for="requests">Special requests (optional)</label><textarea id="requests" rows="3" placeholder="Any additional information or requests?"></textarea></div>
+</div>
+<div class="estimate" aria-live="polite"><h4>Estimated booking summary</h4><div class="estimate-row"><span>Room rate per night</span><strong id="rateDisplay">Not selected</strong></div><div class="estimate-row"><span>Number of nights</span><strong id="nightDisplay">Not calculated</strong></div><div class="estimate-row estimate-total"><span>Estimated total</span><strong id="totalDisplay">GH₵0</strong></div><div class="estimate-row"><span>50% deposit to confirm</span><strong id="depositDisplay">GH₵0</strong></div><div class="estimate-row"><span>Balance at check-in</span><strong id="balanceDisplay">GH₵0</strong></div><p class="hint" id="estimateNote">Select your room and dates to calculate an estimate. Final price and availability must be confirmed by the team.</p></div>
+<label class="checkline"><input type="checkbox" id="ageConfirm" required><span>I confirm that I am 18 years or older and understand that this is a booking enquiry, not a confirmed reservation.</span></label>
+<button class="btn btn-green submit-btn" type="submit">Continue to Gmail</button><p class="hint" style="margin-top:12px">Gmail will open with your booking details already filled in. Review the message and click Send.</p>
+</form></div>
+<aside class="policy-card"><p class="eyebrow">Before you book</p><h3>Reservation policy</h3><ul class="policy-list"><li><strong>Check-in:</strong> 1:00 PM</li><li><strong>Check-out:</strong> 12:00 PM</li><li><strong>Deposit:</strong> 50% deposit required to confirm booking.</li><li><strong>Balance:</strong> Remaining 50% payable upon check-in.</li><li><strong>Cancellation:</strong> 70% refundable if cancelled 24 hours prior to arrival.</li><li><strong>Payment methods:</strong> Instant Bank Transfer or Mobile Money.</li><li><strong>Age requirement:</strong> Guests must be 18 years and older to make a reservation.</li></ul><div class="policy-note"><strong>Booking enquiries</strong><br>All bookings and enquiries are handled via WhatsApp on <a href="https://wa.me/233557434461" target="_blank" rel="noopener"><strong>0557434461</strong></a>. Confirm availability, total cost and payment details before making a deposit.</div></aside>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="index.html"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#178a48"/><circle cx="31" cy="16" r="5.5" fill="#fff"/><path d="M4 34c7-7 13-8 20-4s15 3 20-2a24 24 0 0 1-40 6Z" fill="#1b8fb8"/><path d="M12 30c1-9 5-14 12-16-2 5-1 9 3 12-4 2-10 4-15 4Z" fill="#fff" opacity=".92"/></svg><span>Gomoa Wonderland</span></a><span class="copyright">© 2026 Gomoa Wonderland. All rights reserved.</span></div></footer>
+<script>
+const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("nav");
+menuBtn.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));});
+const checkIn=document.getElementById("checkIn"),checkOut=document.getElementById("checkOut"),daysInput=document.getElementById("days"),roomSelect=document.getElementById("roomType");
+const money=n=>"GH₵"+Number(n).toLocaleString("en-GH");
+function calculateBooking(){
+ const start=checkIn.value?new Date(checkIn.value+"T00:00:00"):null,end=checkOut.value?new Date(checkOut.value+"T00:00:00"):null;
+ let nights=start&&end?Math.round((end-start)/86400000):0;
+ daysInput.value=nights>0?nights+(nights===1?" night":" nights"):(checkIn.value&&checkOut.value?"Check-out must be after check-in":"Select your dates");
+ const option=roomSelect.options[roomSelect.selectedIndex],rate=option&&option.dataset.rate?Number(option.dataset.rate):0;
+ const total=nights>0&&rate>0?nights*rate:0,deposit=total*.5,balance=total-deposit;
+ document.getElementById("rateDisplay").textContent=rate?money(rate):"Not selected";
+ document.getElementById("nightDisplay").textContent=nights>0?nights:"Not calculated";
+ document.getElementById("totalDisplay").textContent=money(total);
+ document.getElementById("depositDisplay").textContent=money(deposit);
+ document.getElementById("balanceDisplay").textContent=money(balance);
+ document.getElementById("estimateNote").textContent=nights>0&&rate?"Estimate only. Availability, final charges and payment details must be confirmed by Gomoa Wonderland.":"Select valid dates and a room to calculate an estimate.";
+ return {nights,rate,total,deposit,balance};
+}
+checkIn.addEventListener("change",()=>{checkOut.min=checkIn.value;if(checkOut.value&&checkOut.value<=checkIn.value)checkOut.value="";calculateBooking();});
+checkOut.addEventListener("change",calculateBooking);roomSelect.addEventListener("change",calculateBooking);
+const today=new Date(),localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);checkIn.min=localToday;
+document.getElementById("bookingForm").addEventListener("submit",event=>{
+ event.preventDefault();const form=event.currentTarget;if(!form.reportValidity())return;
+ const estimate=calculateBooking();
+ if(estimate.nights<=0){checkOut.setCustomValidity("Check-out date must be after check-in date.");checkOut.reportValidity();checkOut.setCustomValidity("");return;}
+ if(!estimate.rate){roomSelect.focus();return;}
+ const name=document.getElementById("fullName").value.trim(),phone=document.getElementById("phone").value.trim(),email=document.getElementById("email").value.trim();
+ const guests=document.getElementById("guests").value,room=roomSelect.value,requests=document.getElementById("requests").value.trim()||"None";
+ const message=["Hello Gomoa Wonderland, I would like to make a booking enquiry.","","GUEST DETAILS",`Full name: ${name}`,`Phone number: ${phone}`,`Email: ${email}`,`Number of guests: ${guests}`,"","BOOKING DETAILS",`Accommodation: ${room}`,`Check-in: ${checkIn.value} (1:00 PM)`,`Check-out: ${checkOut.value} (12:00 PM)`,`Number of nights: ${estimate.nights}`,`Rate per night: ${money(estimate.rate)}`,`Estimated total: ${money(estimate.total)}`,`Estimated 50% deposit: ${money(estimate.deposit)}`,`Balance payable at check-in: ${money(estimate.balance)}`,"",`Special requests: ${requests}`,"","Please confirm room availability, final cost and payment details. Thank you."].join("\n");
+ const subject = "Booking Enquiry - Gomoa Wonderland";
+ const gmailUrl = "https://mail.google.com/mail/?view=cm&fs=1"
+   + "&to=" + encodeURIComponent("princearthur1637@gmail.com")
+   + "&su=" + encodeURIComponent(subject)
+   + "&body=" + encodeURIComponent(message);
+ window.open(gmailUrl, "_blank", "noopener,noreferrer");
+});
+</script>
+</body>
+</html>
